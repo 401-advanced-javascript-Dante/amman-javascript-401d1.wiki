@@ -1,6 +1,9 @@
 ## What does hashing algorithm mean?
 
-A hashing algorithm is a cryptographic hash function. It is a mathematical algorithm that maps data of arbitrary size to a hash of a fixed size. It's designed to be a one-way function, infeasible to invert. However, in recent years several hashing algorithms have been compromised.
+A hashing algorithm is a cryptographic hash function.
+It is a mathematical algorithm that maps data of arbitrary size to a hash of a fixed size.
+It's designed to be a one-way function, infeasible to invert. 
+However, in recent years several hashing algorithms have been compromised.
 
 
 
